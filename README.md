@@ -48,5 +48,38 @@ This is the funding BOM but there is another BOM for all parts and the PCB manuf
 
 ![smth no workiy :C](IMAGES/BOM2.PNG)
 
-PCB manuf. 
-price: 19.30$
+### Core components (Funded)
+ 
+| Item | Qty | Supplier | Cost/item | Total | Link | stock |
+|:-----|:---:|:---------|----------:|------:|:----:|:---:|
+| Waveshare ESP32-S3-Zero | 1 | Waveshare | $5.16 | $5.16 | [AliExpress](https://www.aliexpress.com/item/1005009890203011.html) | 1 |
+| MPR121 capacitive touch breakout | 2 | Realpoy Electronic | $3.46 | $6.92 | [AliExpress](https://www.aliexpress.com/item/1005006960928952.html) | |
+| 0.96" OLED (SSD1306, I²C) | 1 | YouKeyi Store | $2.78 | $2.78 | [AliExpress](https://www.aliexpress.com/item/1005006141235306.html) | |
+| MCP23017 I/O expander | 1 | Silicone Patterned Store | $5.42 | $5.42 | [AliExpress](https://www.aliexpress.com/item/1005009034247985.html) | |
+| CD74HC4067M96 16-ch analog mux | 1 | EC-Buying Ali Store | $2.35 | $2.35 | [AliExpress](https://www.aliexpress.com/item/1005009412625122.html) | |
+| 74AHCT1G125 level shifter (SOT-23-5) | 1 | ITECH Electronic | $4.40 | $4.40 | [AliExpress](https://www.aliexpress.com/item/1005005936926220.html) | |
+| SK6812 Mini-E RGB LED | 1 pack | Venuss 777 Store | $5.08 | $5.08 | [AliExpress](https://www.aliexpress.com/item/1005007863635868.html) | |
+| Alps EC11E rotary encoder (with switch) | 1 | DQLZV Official Store | $2.21 | $2.21 | [AliExpress](https://www.aliexpress.com/item/1005007644083514.html) | |
+| Kailh Choc V1 switches | 1 pack | BQW Enterprise Store | $8.55 | $8.55 | [AliExpress](https://www.aliexpress.com/item/1005006217606250.html) | |
+| Tactile switch 6×6 mm | 1 pack | DNIGEF Electronices Store | $4.19 | $4.19 | [AliExpress](https://www.aliexpress.com/item/1005005292705788.html) | |
+| | | | **Subtotal** | **$47.06** | | |
+| Estimated shipping | | | | $17.54 | | |
+| | | | **Total** | **$64.60** | | |
+
+### Still needed (not funded prob.)
+ 
+| Item | Qty | Supplier | Cost/item | Total | Notes |
+|:-----|:---:|:---------|----------:|------:|:------|
+| FSR pressure sensor (e.g. FSR402 / RP-C10 thin-film) | 8 | TBD | ~$1.20 | ~$9.60 | Drum pads |
+| Bourns PTA slide potentiometer (linear, 10 kΩ) | 3 | TBD (LCSC / Mouser) | ~$1.50 | ~$4.50 | Faders |
+| Fader caps | 3 | TBD | ~$0.50 | ~$1.50 | Must fit PTA shaft |
+| Encoder knobs (6 mm D-shaft) | 2 | TBD | ~$0.75 | ~$1.50 | |
+| Kailh Choc V1 keycaps | 1 pack | TBD | ~$5.00 | ~$5.00 | For the Choc switches |
+| Resistor assortment 0805 (10 kΩ, 330 Ω, …) | 1 kit | TBD | ~$3.00 | ~$3.00 | FSR dividers, LED data line |
+| Capacitor assortment 0805 (100 nF, 10 µF) | 1 kit | TBD | ~$2.00 | ~$2.00 | Decoupling per IC/LED, bulk cap on 5 V |
+| Pin headers + female headers 2.54 mm | 1 set | TBD | ~$2.00 | ~$2.00 | ESP32, MPR121, OLED sockets |
+| PCB (JLCPCB, 5 pcs) incl. shipping | 1 | JLCPCB | ~$7.00 | ~$7.00 | |
+| Rubber feet | 4 | TBD | ~$0.25 | ~$1.00 | |
+| | | | **Subtotal** | **~$37.10** | |
+
+> Case / enclosure and USB-C cable not included.
