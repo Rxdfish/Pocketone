@@ -67,7 +67,7 @@ Sadly there is no firmware yet.
 | Kailh Choc V1 keycaps (for SW1–SW3) | 3 | ~$2.90 | x | Yes |
 | Encoder knobs (6 mm D-shaft) | 2 | ~$0.00 | ebay | no |
 | Fader caps (Bourns PTA) | 3 | ~$0.00 | ebay | no |
-| Female headers 2.54 mm (if modules are socketed) | 1 set | ~$3.80 | x | Yes |
+| Female headers 2.54 mm (if modules are socketed) | 1 set | ~$3.80 | x | no |
 | PCB + assembly (JLCPCB, 5 pcs) incl. shipping | 1 | ~$37 | x | Yes |
 | Rubber feet | 4 | ~$1.00 | | |
 
