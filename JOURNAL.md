@@ -33,23 +33,24 @@ My project is a MIDI Keyboard similar to the one from the tutorial. My boad has 
 
 These additions are some shift and hold features that make buttons usable for multiple things.
 
+
 WHY AM I BUILDING THIS ?
 
 I just thought it would be fun to create one and since im unexperienced in the field, im super excited to test it out and create some tuff music. :3
 
-TABLE OF CONTENT
+TABLE OF CONTENT 
 
 - Repo creation
 - basic layout
 - advanced layout
-- every key usecase
+- every key usecase 
 - complete pin mapout
 - all parts decided
-- nearly complete BOM
+- nearly complete BOM 
 
 - this journal and the first REEL ! XD
 
-BASIC/ADVANCED LAYOUT
+BASIC/ADVANCED LAYOUT 
 
 I created a basic layout and decided what features and buttons i wanted on the board. After that I altered my layout a bit more and changed some features. The board has now designated key and button places and a space for the display and ESP.
 
@@ -70,9 +71,9 @@ I also cooked up all menu features and infos that are shown on the OLED screen.
 
 PIN MAPOUT (pre kicad schematics)
 
-I drew every pin connection on paper first because i like that more and its cleaner to make some changes in my opinion. I created 3 sheets wich will probably be copied 1 to 1 into KICAD.
+I drew every pin connection on paper first because i like that more and its cleaner to make some changes in my opinion. I created 3 sheets wich will probably be copied 1 to 1 into KICAD. 
 
-Those mapings include the esp, the controlls, the display, etc but have a look yourself.
+Those mapings include the esp, the controlls, the display, etc but have a look yourself. 
 
 ![SHEET_3](https://halflife.hackclub-assets.com/sessions/wKsIODyJMOqccfQq70tFSoimsjj2E03H/2df95df0d3fe50007426eadc7d6545deb129ca9cee9aeb1db1fe5361d0f180ff.jpg)
 
@@ -80,9 +81,9 @@ Those mapings include the esp, the controlls, the display, etc but have a look y
 
 ![SHEET_1](https://halflife.hackclub-assets.com/sessions/wKsIODyJMOqccfQq70tFSoimsjj2E03H/bbb95f8fd6ed42a620d01c188b0b5b15eda9a7ddd253c26814249bed93313eaf.jpg)
 
-BOM
+BOM 
 
-last but not least i created a BOM for the project. On paper still but nearly done and ready for push to the Repo XD.
+last but not least i created a BOM for the project. On paper still but nearly done and ready for push to the Repo XD. 
 
 ![BOM](https://halflife.hackclub-assets.com/sessions/wKsIODyJMOqccfQq70tFSoimsjj2E03H/14728e485ac1c879d3d82b2bcd56754979f712bc977c0cdcc81e9bd952205ff4.jpg)
 
@@ -92,7 +93,7 @@ last but not least i created a BOM for the project. On paper still but nearly do
 
 INTRO
 
-This is my last journal befor submission. Sadly the project isnt as polished as i liked it to be but it will be enough to get it. Hopefully I can still add more features before i order.
+This is my last journal befor submission. Sadly the project isnt as polished as i liked it to be but it will be enough to get it. Hopefully I can still add more features before i order. 
 
 TABLE OF CONTENTS
 
@@ -101,25 +102,26 @@ TABLE OF CONTENTS
 - Assigning footprints
 - pcb layout
 
+
 REVISIONS
 
 I changed some notes of the pin maps and checked it with some datasheets. It was boring work and there was not much to show afterwards but it was needed nontheless.
 
 ![IMG_3197](https://halflife.hackclub-assets.com/sessions/wKsIODyJMOqccfQq70tFSoimsjj2E03H/3ecd3a2a1a66fca2ab7cd306bd17f3e16d2a1e2079752825e0de5e213afa7d91.jpg)
 
-SCEMATICS
+SCEMATICS 
 
-See lapse
+See lapse 
 
-FOOTPRINTS
-
-see lapse
-
-PCB LAYOUT
+FOOTPRINTS 
 
 see lapse
 
-Thanks for reading this rather short journal. The main info is in the timelapes, there is not much to say about them
+PCB LAYOUT 
+
+see lapse
+
+Thanks for reading this rather short journal. The main info is in the timelapes, there is not much to say about them 
 
 ![IMG_3198](https://halflife.hackclub-assets.com/sessions/wKsIODyJMOqccfQq70tFSoimsjj2E03H/cce137b2fe234a5a9d018a6703d8d4d8afd0165b0d24eb6ad876bf46dd4738a1.jpg)
 
