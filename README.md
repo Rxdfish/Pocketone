@@ -64,7 +64,7 @@ Sadly there is no firmware yet.
 
 | Item | Qty | Est. cost | Done | funding | link |
 |:-----|:---:|----------:|:----:|:---:|:---:|
-| Kailh Choc V1 keycaps (for SW1–SW3) | 3 | ~$2.90 | x | Yes | [Keycapss](https://keycapsss.com/Kailh-Low-Profile-Keycaps-Blank-for-Choc-Switches/KC10225-1U-BK) |
+| Kailh Choc V1 keycaps (for SW1–SW3) | 3 | $2.90 | x | Yes | [Keycapss](https://keycapsss.com/Kailh-Low-Profile-Keycaps-Blank-for-Choc-Switches/KC10225-1U-BK) |
 | Encoder knobs (6 mm D-shaft) | 2 | ~$0.00 | ebay | no | |
 | Fader caps (Bourns PTA) | 3 | ~$0.00 | ebay | no | |
 | Female headers 2.54 mm (if modules are socketed) | 1 set | ~$3.80 | x | no | |
