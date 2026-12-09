@@ -1,5 +1,7 @@
 # Pocketone
 A compact midi board that fits into any pocket and still has a lot of features 
+
+based of https://github.com/KaiPereira/MIDI-Keypad
 ![smth no workiy :C](IMAGES/MIDI2.PNG)
 
 
