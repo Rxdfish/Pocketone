@@ -8634,7 +8634,7 @@
 	)
 	(global_label "KEY_CS"
 		(shape input)
-		(at 63.5 134.62 0)
+		(at 63.5 157.48 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8644,7 +8644,7 @@
 		)
 		(uuid "07becdde-99d1-4382-b6d3-c50d8c63ef1e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 73.4399 134.62 0)
+			(at 73.4399 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8850,7 +8850,7 @@
 	)
 	(global_label "KEY_H"
 		(shape input)
-		(at 63.5 160.02 0)
+		(at 63.5 132.08 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8860,7 +8860,7 @@
 		)
 		(uuid "22c1f997-c9f8-48be-be63-3c3c7ed98460")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 72.2909 160.02 0)
+			(at 72.2909 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9042,7 +9042,7 @@
 	)
 	(global_label "KEY_GS"
 		(shape input)
-		(at 63.5 152.4 0)
+		(at 63.5 139.7 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9052,7 +9052,7 @@
 		)
 		(uuid "43469203-a40e-4365-8c82-428e951e5a08")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 73.4399 152.4 0)
+			(at 73.4399 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9378,7 +9378,7 @@
 	)
 	(global_label "KEY_C"
 		(shape input)
-		(at 63.5 132.08 0)
+		(at 63.5 160.02 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9388,7 +9388,7 @@
 		)
 		(uuid "66e34bd7-e76e-4f36-9f82-c86020720e2e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 72.2304 132.08 0)
+			(at 72.2304 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9474,7 +9474,7 @@
 	)
 	(global_label "KEY_D"
 		(shape input)
-		(at 63.5 137.16 0)
+		(at 63.5 154.94 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9484,7 +9484,7 @@
 		)
 		(uuid "79e78c06-6825-4c3d-b125-4d1ae714eb8b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 72.2304 137.16 0)
+			(at 72.2304 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9834,7 +9834,7 @@
 	)
 	(global_label "KEY_AS"
 		(shape input)
-		(at 63.5 157.48 0)
+		(at 63.5 134.62 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9844,7 +9844,7 @@
 		)
 		(uuid "96818b07-ea60-4abf-b966-d45ae80b790f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 73.2585 157.48 0)
+			(at 73.2585 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9858,7 +9858,7 @@
 	)
 	(global_label "KEY_E"
 		(shape input)
-		(at 63.5 142.24 0)
+		(at 63.5 149.86 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9868,7 +9868,7 @@
 		)
 		(uuid "97c9e64f-6842-4869-8137-54777b513790")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 72.1094 142.24 0)
+			(at 72.1094 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10170,7 +10170,7 @@
 	)
 	(global_label "KEY_FS"
 		(shape input)
-		(at 63.5 147.32 0)
+		(at 63.5 144.78 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10180,7 +10180,7 @@
 		)
 		(uuid "b8cba12e-c38f-4dc2-bb68-9f1084cb77db")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 73.2585 147.32 0)
+			(at 73.2585 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10266,7 +10266,7 @@
 	)
 	(global_label "KEY_A"
 		(shape input)
-		(at 63.5 154.94 0)
+		(at 63.5 137.16 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10276,7 +10276,7 @@
 		)
 		(uuid "c4c98ccb-ee7d-4481-a364-2da6985bc2ed")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 72.049 154.94 0)
+			(at 72.049 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10338,7 +10338,7 @@
 	)
 	(global_label "KEY_DS"
 		(shape input)
-		(at 63.5 139.7 0)
+		(at 63.5 152.4 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10348,7 +10348,7 @@
 		)
 		(uuid "cef45a4f-1ee7-45c9-ae34-a7d0088d67de")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 73.4399 139.7 0)
+			(at 73.4399 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10386,7 +10386,7 @@
 	)
 	(global_label "KEY_G"
 		(shape input)
-		(at 63.5 149.86 0)
+		(at 63.5 142.24 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10396,7 +10396,7 @@
 		)
 		(uuid "d3388141-fcea-4bed-8ec5-5ab3fe6ea4f7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 72.2304 149.86 0)
+			(at 72.2304 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10458,7 +10458,7 @@
 	)
 	(global_label "KEY_F"
 		(shape input)
-		(at 63.5 144.78 0)
+		(at 63.5 147.32 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10468,7 +10468,7 @@
 		)
 		(uuid "d87008b7-911f-4084-b11b-85dde8f0d444")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 72.049 144.78 0)
+			(at 72.049 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11334,7 +11334,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTA1543_Single_Slide"
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTA4543_Single_Slide"
 			(at 48.26 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -12344,7 +12344,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Hackclub Footprints:OLED_0.91_128x32"
+		(property "Footprint" "Imported Parts 2:Display_128x64_096_I2C"
 			(at 36.83 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -12518,7 +12518,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+		(property "Footprint" "MIDI_Keypad:FSR402_Pad_22mm"
 			(at 73.66 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -12675,7 +12675,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTA1543_Single_Slide"
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTA4543_Single_Slide"
 			(at 26.67 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -12794,7 +12794,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MIDI_Keypad:TouchKeys_1Octave"
 			(at 99.06 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -13141,7 +13141,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+		(property "Footprint" "MIDI_Keypad:FSR402_Pad_22mm"
 			(at 119.38 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -13850,7 +13850,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+		(property "Footprint" "MIDI_Keypad:FSR402_Pad_22mm"
 			(at 134.62 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -14964,7 +14964,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+		(property "Footprint" "MIDI_Keypad:FSR402_Pad_22mm"
 			(at 58.42 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -16567,7 +16567,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+		(property "Footprint" "MIDI_Keypad:FSR402_Pad_22mm"
 			(at 43.18 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -19245,7 +19245,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+		(property "Footprint" "MIDI_Keypad:FSR402_Pad_22mm"
 			(at 104.14 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -19326,7 +19326,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+		(property "Footprint" "MIDI_Keypad:FSR402_Pad_22mm"
 			(at 27.94 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -19744,7 +19744,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+		(property "Footprint" "MIDI_Keypad:FSR402_Pad_22mm"
 			(at 88.9 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -21300,7 +21300,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTA1543_Single_Slide"
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTA4543_Single_Slide"
 			(at 69.85 95.25 0)
 			(hide yes)
 			(show_name no)
